@@ -1,67 +1,73 @@
-![Stark Industries Header](https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:FF3B30,100:FFD700&height=200&section=header&text=ASHWANI%20KUMAR%20SONU&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=THE%20MIND%20BEHIND%20THE%20MACHINE&descAlignY=58&descSize=15)
 
-# ⚡ Welcome to My Digital Lab
 
-### 💻 Computer Science Enthusiast | Python Developer | Data Analytics | Full-Stack Developer
+\<h3 align="center">BI Developer | BI Engineer | Data Analyst | Data Engineer | Aspiring Data Scientist\</h3>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1000&color=FF3B30&center=true&vCenter=true&width=750&lines=I+AM+IRON+MAN...+OF+CODE!;Building+Ideas+Into+Reality;Python+%7C+Java+%7C+SQL;Data+Analytics+%26+Full+Stack;JARVIS%2C+LET'S+BUILD+SOMETHING!)
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=06B6D4&center=true&vCenter=true&width=850&lines=Turning+Raw+Data+Into+Actionable+Insights;Building+Data+Pipelines+%26+Analytics+Solutions;SQL+%7C+Python+%7C+Excel+%7C+BI;Exploring+Machine+Learning+%26+Data+Science;From+Data+Engineering+to+Business+Intelligence](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=2500\&pause=1000\&color=06B6D4\&center=true\&vCenter=true\&width=850\&lines=Turning+Raw+Data+Into+Actionable+Insights;Building+Data+Pipelines+%26+Analytics+Solutions;SQL+%7C+Python+%7C+Excel+%7C+BI;Exploring+Machine+Learning+%26+Data+Science;From+Data+Engineering+to+Business+Intelligence)" alt="Typing SVG" /> \</p>
 
-![JARVIS](https://img.shields.io/badge/J.A.R.V.I.S.-ONLINE-FF3B30?style=for-the-badge)
-![Arc Reactor](https://img.shields.io/badge/ARC_REACTOR-POWERED-FFD700?style=for-the-badge)
-![Stark Industries](https://img.shields.io/badge/STARK_INDUSTRIES-TECH-8B0000?style=for-the-badge)
+\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-BUSINESS_INTELLIGENCE-0284C7?style=for-the-badge](https://img.shields.io/badge/FOCUS-BUSINESS_INTELLIGENCE-0284C7?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/DOMAIN-DATA_ENGINEERING-0891B2?style=for-the-badge](https://img.shields.io/badge/DOMAIN-DATA_ENGINEERING-0891B2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/MINDSET-DATA_DRIVEN-0E7490?style=for-the-badge](https://img.shields.io/badge/MINDSET-DATA_DRIVEN-0E7490?style=for-the-badge)" /> \</p>
 
 ---
 
-## 🦾 About the Developer
+## 👨‍💻 About Me
 
-> "Sometimes you gotta run before you can walk." — Tony Stark
+Hi! I'm **Ashwani Kumar Sonu**, a Computer Science enthusiast interested in transforming data into meaningful business decisions.
 
-I'm **Ashwani Kumar Sonu**, passionate about programming, problem-solving, data analytics and software development.
+I enjoy working across the data lifecycle — from collecting and cleaning raw data to analysing it, building visualisations and discovering patterns that support better decisions.
 
-I enjoy exploring technologies, building applications and continuously upgrading my technical skills.
-
-- 🔭 Working with Python, SQL, Advanced Excel and Data Analytics.
-- 🌱 Learning Java (DSA), Core Python and MERN Stack.
-- 🧠 Interested in Data Science, Business Analytics and Software Engineering.
-- 👯 Open to Python, Analytics and Open Source collaborations.
-- 🤝 Exploring React, Node.js, APIs and System Design.
-- 💬 Ask me about Python, SQL and Computer Science fundamentals.
-- 📫 Email: [sonuashwanikumarsonu@gmail.com](mailto:sonuashwanikumarsonu@gmail.com)
-
----
-
-## 🤖 J.A.R.V.I.S. — System Status
-
-![Programming](https://img.shields.io/badge/SYSTEM-PROGRAMMING-FF3B30?style=flat-square)
-![Development](https://img.shields.io/badge/MODE-DEVELOPMENT-FFD700?style=flat-square)
-![Learning](https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-FF3B30?style=flat-square)
-
-| System Module | Technology |
-|:---|:---|
-| 🧠 Intelligence | Python, Java |
-| 📊 Data Analysis | SQL, Excel |
-| 🌐 Web Interface | HTML, CSS, JavaScript |
-| ⚙️ Backend | Node.js |
-| 🗄️ Database | MySQL, MongoDB |
-| 🔧 Engineering Tools | Git, GitHub, VS Code |
+- 📊 Interested in Business Intelligence and Data Analytics.
+- 🏗️ Exploring Data Engineering, ETL and data pipelines.
+- 🐍 Working with Python and SQL for data-related tasks.
+- 📈 Interested in dashboards, reporting and data visualisation.
+- 🤖 Exploring Data Science, statistics and Machine Learning.
+- 🌱 Continuously improving my skills in programming and analytics.
+- 🤝 Open to collaboration on Python, SQL, analytics and open-source projects.
+- 📫 Email: [sonuashwanikumarsonu@gmail.com](mailto\:sonuashwanikumarsonu@gmail.com)
 
 ---
 
-## ⚡ Stark Technology Arsenal
+## 🎯 My Data Career Focus
+
+| Domain                   | Areas of Interest                                  |
+| :----------------------- | :------------------------------------------------- |
+| 📊 Business Intelligence | KPI Reporting, Dashboards, Business Insights       |
+| 📈 Data Analytics        | Data Cleaning, EDA, Statistical Analysis           |
+| 🏗️ Data Engineering     | ETL, Data Pipelines, Data Warehousing              |
+| 🤖 Data Science          | Statistics, Machine Learning, Predictive Analytics |
+| 💻 Programming           | Python, Java, JavaScript                           |
+| 🗄️ Database             | SQL, MySQL, MongoDB                                |
+
+---
+
+## 🛠️ Technical Skills & Tools
 
 ### Programming Languages
 
-![Programming Languages](https://skillicons.dev/icons?i=python,java,js&theme=dark)
+
+
+### Data Analytics & Business Intelligence
+
+
+
+\
+
+
+### Databases & Data Engineering
+
+
+\
+
 
 ### Web Development
 
-![Web Development](https://skillicons.dev/icons?i=html,css,react,nodejs,mongodb&theme=dark)
 
-### Database & Development Tools
 
-![Development Tools](https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark)
+### Development Tools
 
-### Computer Science Fundamentals
+
+
+---
+
+## 🧠 Computer Science Foundation
 
 - Data Structures and Algorithms
 - Object-Oriented Programming
@@ -69,59 +75,63 @@ I enjoy exploring technologies, building applications and continuously upgrading
 - Operating Systems
 - Computer Networks
 - Computer Organization and Architecture
-
-### Data & Business Analytics
-
-- Python for Data Analysis
-- SQL
-- Microsoft Excel
-- Data Visualization
-- Business Analytics
+- Software Engineering
 
 ---
 
-## 📊 Stark Performance Dashboard
+## 🔄 The Data Lifecycle
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AshwaniKrSonu619&show_icons=true&theme=dark&hide_border=true&title_color=FF3B30&icon_color=FFD700&text_color=FFFFFF&bg_color=0D1117)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AshwaniKrSonu619&layout=compact&theme=dark&hide_border=true&title_color=FF3B30&text_color=FFFFFF&bg_color=0D1117)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=AshwaniKrSonu619&theme=dark&hide_border=true&ring=FF3B30&fire=FFD700&currStreakLabel=FF3B30&background=0D1117)
-
----
-
-## 🔥 Arc Reactor — Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=AshwaniKrSonu619&bg_color=0d1117&color=FFD700&line=FF3B30&point=FFD700&area=true&hide_border=true)
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/01-DATA_COLLECTION-075985?style=for-the-badge](https://img.shields.io/badge/01-DATA_COLLECTION-075985?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/02-DATA_CLEANING-0369A1?style=for-the-badge](https://img.shields.io/badge/02-DATA_CLEANING-0369A1?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/03-ETL_PIPELINES-0E7490?style=for-the-badge](https://img.shields.io/badge/03-ETL_PIPELINES-0E7490?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/04-DATA_ANALYSIS-0891B2?style=for-the-badge](https://img.shields.io/badge/04-DATA_ANALYSIS-0891B2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/05-VISUALIZATION-06B6D4?style=for-the-badge](https://img.shields.io/badge/05-VISUALIZATION-06B6D4?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/06-BUSINESS_INSIGHTS-155E75?style=for-the-badge](https://img.shields.io/badge/06-BUSINESS_INSIGHTS-155E75?style=for-the-badge)" />
+\</p>
 
 ---
 
-## 🏆 Developer Achievements
+## 📊 GitHub Analytics Dashboard
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=AshwaniKrSonu619&theme=darkhub&no-frame=true&margin-w=8&column=6)
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=AshwaniKrSonu619&show_icons=true&theme=tokyonight&hide_border=true&title_color=06B6D4&icon_color=38BDF8&bg_color=0B1220](https://github-readme-stats.vercel.app/api?username=AshwaniKrSonu619\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=06B6D4\&icon_color=38BDF8\&bg_color=0B1220)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AshwaniKrSonu619&layout=compact&theme=tokyonight&hide_border=true&title_color=06B6D4&bg_color=0B1220](https://github-readme-stats.vercel.app/api/top-langs/?username=AshwaniKrSonu619\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=06B6D4\&bg_color=0B1220)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=AshwaniKrSonu619&theme=tokyonight&hide_border=true&background=0B1220&ring=06B6D4&fire=38BDF8&currStreakLabel=06B6D4](https://streak-stats.demolab.com?user=AshwaniKrSonu619\&theme=tokyonight\&hide_border=true\&background=0B1220\&ring=06B6D4\&fire=38BDF8\&currStreakLabel=06B6D4)" />
+\</p>
 
 ---
 
-## 🌐 Connect to the Stark Network
+## 📈 Contribution Activity
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshwaniKrSonu619)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashwani-kumar-sonu-2a5288212/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iamashwani_sonu/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Ashwani_619/)
-[![HackerEarth](https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white)](https://www.hackerearth.com/@ashwanikumar22)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sonuashwanikumarsonu@gmail.com)
+
+
+---
+
+## 🏆 GitHub Achievements
+
+
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://github.com/AshwaniKrSonu619](https://github.com/AshwaniKrSonu619)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/ashwani-kumar-sonu-2a5288212/](https://www.linkedin.com/in/ashwani-kumar-sonu-2a5288212/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/iamashwani_sonu/](https://www.instagram.com/iamashwani_sonu/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/Ashwani_619/](https://leetcode.com/Ashwani_619/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="[https://www.hackerearth.com/@ashwanikumar22](https://www.hackerearth.com/@ashwanikumar22)">     \<img src="[https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white](https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge\&logo=hackerearth\&logoColor=white)" />   \</a>   \<a href="mailto\:sonuashwanikumarsonu\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
 ---
 
 ## 👀 Profile Visitors
 
-![Profile Views](https://komarev.com/ghpvc/?username=AshwaniKrSonu619&label=STARK_NETWORK_VISITORS&color=FF3B30&style=for-the-badge)
+
 
 ---
 
-# ⚡ THE FUTURE IS BUILT, NOT WAITED FOR.
+\<h3 align="center">📊 DATA IS THE NEW LANGUAGE. INSIGHTS ARE THE REAL POWER.\</h3>
 
+\<p align="center">
+&#x20; \<i>Turning information into intelligence, one dataset at a time.\</i>
+\</p>
 
-![Stark Industries Footer](https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:FF3B30,100:8B0000&height=120&section=footer)
-
-**Thanks for visiting my digital laboratory. Keep coding. Keep innovating. 🚀**
