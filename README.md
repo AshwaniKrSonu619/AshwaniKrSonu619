@@ -1,4 +1,6 @@
-# Ashwani Kumar Sonu
+![Data Professional Banner](https://capsule-render.vercel.app/api?type=waving&color=0:071A2B,50:075985,100:06B6D4&height=200&section=header&text=ASHWANI%20KUMAR%20SONU&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DATA%20%7C%20INSIGHTS%20%7C%20INTELLIGENCE&descAlignY=58&descSize=16)
+
+# 👋 Hi, I'm Ashwani Kumar Sonu
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=06B6D4&center=true&vCenter=true&width=850&lines=Turning+Raw+Data+Into+Actionable+Insights;Building+Data+Pipelines+%26+Analytics+Solutions;SQL+%7C+Python+%7C+Excel+%7C+BI;Exploring+Machine+Learning+%26+Data+Science;From+Data+Engineering+to+Business+Intelligence)
 
@@ -49,7 +51,7 @@ I enjoy working across the data lifecycle — from collecting and cleaning raw d
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Data Analytics](https://img.shields.io/badge/Data_Analytics-0284C7?style=for-the-badge)
-![BI](https://img.shields.io/badge/Business_Intelligence-0891B2?style=for-the-badge)
+![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-0891B2?style=for-the-badge)
 
 ### Databases & Data Engineering
 
@@ -103,13 +105,19 @@ I enjoy working across the data lifecycle — from collecting and cleaning raw d
 
 ## 📈 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=AshwaniKrSonu619&bg_color=0B1220&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&hide_border=true)
+![GitHub Contributions](https://ghchart.rshah.org/06B6D4/AshwaniKrSonu619)
+
+[View My GitHub Contribution History](https://github.com/AshwaniKrSonu619)
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 GitHub Achievements & Profile
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=AshwaniKrSonu619&theme=algolia&no-frame=true&margin-w=8&column=6)
+![GitHub Followers](https://img.shields.io/github/followers/AshwaniKrSonu619?label=Followers&style=for-the-badge&color=0891B2)
+
+[Explore My GitHub Repositories](https://github.com/AshwaniKrSonu619?tab=repositories)
+
+[View My GitHub Profile](https://github.com/AshwaniKrSonu619)
 
 ---
 
